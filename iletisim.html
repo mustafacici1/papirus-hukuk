@@ -186,7 +186,6 @@
         <span style="color: var(--muted);">/</span>
         <span style="color: var(--text);">İletişim &amp; Ön Görüşme</span>
       </nav>
-      <span class="text-[11px] font-mono hidden sm:inline" style="color: var(--muted);">KAYIT PROTOKOLÜ • REF. 2025/C</span>
     </div>
   </section>
 
@@ -221,11 +220,8 @@
               <div class="flex flex-col">
                 <h3 class="card-title">Formunuz İletilmiştir</h3>
                 <p class="text-sm leading-relaxed mt-1" style="color: var(--text-secondary);">
-                  Tarafımıza ulaştırdığınız ön bilgilendirme kaydı dosyalanmıştır. İnceleme neticesinde, belirtilen iletişim bilgileri üzerinden en geç 1-3 iş günü içinde tarafınıza geri dönüş sağlanacaktır.
+                  Tarafımıza ulaştırdığınız ön bilgilendirme talebi kaydedilmiştir. İnceleme sonucunda, belirttiğiniz iletişim bilgileri üzerinden en geç 1-3 iş günü içinde tarafınıza geri dönüş sağlanacaktır.
                 </p>
-                <div class="mt-3 text-xs font-mono text-bronze font-semibold">
-                  Müracaat No: #PP-8491-TR
-                </div>
               </div>
             </div>
           </div>
@@ -239,8 +235,8 @@
             <!-- Section 01 -->
             <div class="border-b border-[var(--border)] pb-4">
               <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze block mb-1">Kısım 01</span>
-              <h2 class="card-title">Taraf Bilgileri</h2>
-              <p class="text-xs md:text-sm mt-1" style="color: var(--muted);">Resmi evrak ve müzakereler için iletişim bilgilerinizi giriniz.</p>
+              <h2 class="card-title">İletişim Bilgileri</h2>
+              <p class="text-xs md:text-sm mt-1" style="color: var(--muted);">Size dönüş yapabilmemiz için iletişim bilgilerinizi giriniz.</p>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -290,7 +286,7 @@
                     <option disabled selected value="">Lütfen bir çalışma alanı seçiniz</option>
                     <option value="Hukuki Danışmanlık">Hukuki Danışmanlık</option>
                     <option value="Önleyici Hukuk & Risk Yönetimi">Önleyici Hukuk &amp; Risk Yönetimi</option>
-                    <option value="Dava Takibi & İhtilaf Çözümü">Dava Takibi &amp; İhtilaf Çözümü</option>
+                    <option value="Dava Takibi & Uyuşmazlık Çözümü">Dava Takibi &amp; Uyuşmazlık Çözümü</option>
                     <option value="Şirketler & Ticaret Hukuku">Şirketler &amp; Ticaret Hukuku</option>
                     <option value="Gayrimenkul & Kira Hukuku">Gayrimenkul &amp; Kira Hukuku</option>
                     <option value="İş ve Sosyal Güvenlik Hukuku">İş ve Sosyal Güvenlik Hukuku</option>
@@ -309,7 +305,7 @@
                 </div>
                 <textarea class="editorial-input resize-y" id="description" name="Aciklama" maxlength="1200" oninput="document.getElementById('charCounter').textContent = this.value.length + ' / 1200';" placeholder="Mevcut durumunuzu, somut olayın kronolojisini ve beklentinizi kısaca özetleyiniz. Lütfen üçüncü kişilere ait hassas kişisel verileri paylaşmayınız." required rows="6"></textarea>
                 <p class="text-xs italic mt-1" style="color: var(--muted);">
-                  * Ön görüşme için temel vakıaların aktarılması yeterli olup, teferruatlı deliller toplantı esnasında talep edilecektir.
+                  * Ön görüşme için temel bilgilerin aktarılması yeterli olup, detaylı belgeler görüşme sırasında talep edilecektir.
                 </p>
               </div>
             </div>
@@ -326,7 +322,7 @@
               <div class="p-4 rounded bg-[var(--bg-subtle)] flex items-start gap-3">
                 <i data-lucide="shield-check" class="w-5 h-5 text-bronze shrink-0 mt-0.5"></i>
                 <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
-                  İletişim formunun iletilmesi tek başına vekâlet ilişkisi ya da avukat-müvekkil ilişkisi tesis etmez. Türkiye Barolar Birliği Reklam Yasağı Yönetmeliği gereği form yalnızca ön bilgilendirme ve randevu planlaması amacıyla kullanılmaktadır.
+                  İletişim formunun iletilmesi tek başına vekâlet ilişkisi ya da avukat-müvekkil ilişkisi oluşturmaz. Türkiye Barolar Birliği Reklam Yasağı Yönetmeliği gereği form yalnızca ön bilgilendirme ve randevu planlaması amacıyla kullanılmaktadır.
                 </p>
               </div>
             </div>
@@ -347,8 +343,8 @@
         <div class="lg:col-span-4 flex flex-col gap-6" data-gsap="reveal">
           <!-- Working Hours -->
           <div class="editorial-card p-6 md:p-7">
-            <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze block mb-1">Çalışma Disiplini</span>
-            <h3 class="card-title mb-5">Müzakere Saatleri</h3>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze block mb-1">Çalışma Saatleri</span>
+            <h3 class="card-title mb-5">Görüşme Saatleri</h3>
             <div class="flex flex-col gap-2.5 text-sm">
               <div class="flex justify-between items-center py-2.5 px-3.5 rounded bg-[var(--bg-subtle)]">
                 <span class="font-medium" style="color: var(--text);">Pazartesi – Cuma</span>
@@ -364,7 +360,7 @@
               </div>
             </div>
             <p class="text-xs mt-5 leading-relaxed" style="color: var(--muted);">
-              Ön görüşmeler ofisimizde yüz yüze veya talebinize binaen şifreli video konferans ortamında icra edilmektedir.
+              Ön görüşmeler ofisimizde yüz yüze veya talep edilmesi halinde video konferans yoluyla gerçekleştirilmektedir.
             </p>
           </div>
 
@@ -394,10 +390,7 @@
 
           <!-- Visual Card -->
           <div class="arch-image-frame h-48">
-            <img class="w-full h-full object-cover" alt="Papirüs Hukuk Bürosu Bandırma Ofisi" src="resim5.webp" width="500" height="300" loading="lazy"/>
-            <div class="absolute inset-0 bg-gradient-to-t from-[#141614]/85 via-transparent to-transparent flex items-end p-4">
-              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#f4f2ed]">Kişisel Gizlilik • Sessiz Odak</span>
-            </div>
+            <img class="w-full h-full object-cover" alt="Papirüs Hukuk Bürosu" src="resim5.webp" width="500" height="300" loading="lazy"/>
           </div>
 
           <!-- Confidentiality Note -->
@@ -405,9 +398,9 @@
             <div class="flex items-start gap-3">
               <i data-lucide="lock" class="w-4 h-4 text-bronze shrink-0 mt-0.5"></i>
               <div>
-                <h4 class="text-xs font-semibold uppercase tracking-[0.15em] mb-1" style="color: var(--text);">Ketumiyet Yükümlülüğü</h4>
+                <h4 class="text-xs font-semibold uppercase tracking-[0.15em] mb-1" style="color: var(--text);">Gizlilik Yükümlülüğü</h4>
                 <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
-                  Avukatlık Kanunu'nun 36. maddesi gereğince, büromuza iletilen tüm evrak ve veriler süresiz meslek sırrı kapsamında muhafaza edilir.
+                  Avukatlık Kanunu'nun 36. maddesi gereğince, büromuza iletilen tüm belge ve bilgiler süresiz meslek sırrı kapsamında korunur.
                 </p>
               </div>
             </div>
@@ -426,7 +419,7 @@
             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Aşama 01</span>
             <h4 class="card-title mt-1.5 mb-2.5">Ön İnceleme</h4>
             <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
-              İletilen form verisi yetkili avukatlarımız tarafından incelenir ve olası menfaat çatışması taraması icra edilir.
+              İletilen form bilgileri incelenir ve olası menfaat çatışması kontrolü yapılır.
             </p>
           </div>
           <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: 24 Saat</span>
@@ -437,10 +430,10 @@
             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Aşama 02</span>
             <h4 class="card-title mt-1.5 mb-2.5">Görüşme Randevusu</h4>
             <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
-              Talebiniz doğrultusunda fiziksel ya da güvenli dijital platform üzerinden toplantı saati belirlenir.
+              Talebiniz doğrultusunda ofisimizde yüz yüze ya da çevrim içi ortamda görüşme saati belirlenir.
             </p>
           </div>
-          <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Karşılıklı Mutabakat</span>
+          <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Ortak Planlama</span>
         </div>
 
         <div class="editorial-card p-7 flex flex-col justify-between">
@@ -448,10 +441,10 @@
             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Aşama 03</span>
             <h4 class="card-title mt-1.5 mb-2.5">Strateji &amp; Yol Haritası</h4>
             <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
-              Ön görüşme akabinde hukuki risk tespiti, muhtemel neticeler ve avukatlık sözleşmesi şartları takdim edilir.
+              Ön görüşme sonrasında hukuki risk değerlendirmesi, olası sonuçlar ve süreç yol haritası paylaşılır.
             </p>
           </div>
-          <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Raporlama</span>
+          <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Bilgilendirme</span>
         </div>
       </div>
     </div>
@@ -466,7 +459,7 @@
             <span class="eyebrow mb-2">Ofis &amp; Ulaşım</span>
             <h2 class="section-title">Ofisimiz</h2>
             <p class="text-sm md:text-base leading-relaxed mt-3" style="color: var(--text-secondary);">
-              Balıkesir ili Bandırma ilçesinde, adliye ve liman aksına yakın konumda bulunan ofisimizde müvekkil kabulü randevu esasıyla gerçekleştirilmektedir.
+              Balıkesir ili Bandırma ilçesinde bulunan ofisimizde müvekkil kabulü randevu esasıyla gerçekleştirilmektedir.
             </p>
           </div>
 
@@ -497,18 +490,8 @@
 
         <div class="lg:col-span-7">
           <div class="editorial-card p-3">
-            <div class="relative w-full h-80 sm:h-96 rounded overflow-hidden bg-cover bg-center" style="background-image: url('resim1.avif');">
-              <div class="absolute inset-0 bg-[#141614]/45 flex items-center justify-center p-6 text-center">
-                <div class="bg-[#141614]/95 text-[#f4f2ed] p-7 rounded border border-[#2c2f2b] max-w-md shadow-2xl">
-                  <i data-lucide="building-2" class="w-7 h-7 text-[#b89668] mx-auto mb-3"></i>
-                  <h3 class="font-serif text-2xl">Papirüs Hukuk Bürosu</h3>
-                  <p class="text-xs text-[#a3a198] mt-1">Bandırma / Balıkesir</p>
-                  <div class="mt-4 pt-3 border-t border-[#2c2f2b] flex items-center justify-center gap-2 text-xs font-semibold text-[#b89668]">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                    <span>Görüşmeler Randevu İle Yapılmaktadır</span>
-                  </div>
-                </div>
-              </div>
+            <div class="arch-image-frame w-full h-80 sm:h-96">
+              <img src="resim1.avif" alt="Papirüs Hukuk Bürosu Bandırma" class="w-full h-full object-cover" loading="lazy"/>
             </div>
           </div>
         </div>
@@ -533,7 +516,7 @@
             </div>
           </div>
           <p class="text-sm text-[#a3a198] max-w-sm my-5 leading-relaxed">
-            Hukuki güvenliğinizi stratejik derinlik, mesleki ketumiyet ve akademik disiplin ile güvence altına alan hukuk ve danışmanlık bürosu.
+            Hukuki güvenliğinizi stratejik bakış açısı, mesleki gizlilik ve özenli çalışma disiplini ile güvence altına alan hukuk ve danışmanlık bürosu.
           </p>
         </div>
         <div class="flex items-center gap-5 pt-2">
