@@ -115,7 +115,7 @@
         if (honey && honey.value) return;
 
         const recipient = consultationForm.getAttribute('data-recipient') || 'mustafa.cici12@hotmail.com';
-        const web3Key = (consultationForm.getAttribute('data-web3forms-key') || '').trim();
+        const scriptUrl = (consultationForm.getAttribute('data-script-url') || '').trim();
 
         const firstName = (document.getElementById('firstName')?.value || '').trim();
         const lastName = (document.getElementById('lastName')?.value || '').trim();
@@ -153,58 +153,27 @@
 
         let sentViaApi = false;
 
-        // Layer 1: Web3Forms API (if access key is configured)
-        if (web3Key) {
+        // Layer 1: Google Apps Script Direct Mail Backend (CORS-safe text/plain JSON)
+        if (scriptUrl) {
           try {
             const controller = new AbortController();
-            const timer = setTimeout(() => controller.abort(), 5000);
-            const res = await fetch('https://api.web3forms.com/submit', {
+            const timer = setTimeout(() => controller.abort(), 8000);
+            const res = await fetch(scriptUrl, {
               method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
               body: JSON.stringify({
-                access_key: web3Key,
-                subject: subjectText,
-                from_name: 'Papirüs Hukuk Web Sitesi',
                 name: fullName,
                 email: email,
                 phone: phone,
                 category: category,
-                message: description
+                message: description,
+                honey: honey ? honey.value : ''
               }),
               signal: controller.signal
             });
             clearTimeout(timer);
             const data = await res.json();
             if (data && data.success) sentViaApi = true;
-          } catch (_) {
-            sentViaApi = false;
-          }
-        }
-
-        // Layer 2: FormSubmit AJAX with strict 3.5s timeout (never hangs)
-        if (!sentViaApi) {
-          try {
-            const controller = new AbortController();
-            const timer = setTimeout(() => controller.abort(), 3500);
-            const res = await fetch(`https://formsubmit.co/ajax/${recipient}`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-              body: JSON.stringify({
-                _subject: subjectText,
-                _captcha: 'false',
-                Ad_Soyad: fullName,
-                Email: email,
-                Telefon: phone,
-                Hukuki_Konu: category,
-                Aciklama: description
-              }),
-              signal: controller.signal
-            });
-            clearTimeout(timer);
-            const data = await res.json();
-            if (data && (data.success === 'true' || data.success === true)) {
-              sentViaApi = true;
-            }
           } catch (_) {
             sentViaApi = false;
           }
