@@ -114,7 +114,7 @@
         const honey = document.getElementById('honeypotField');
         if (honey && honey.value) return;
 
-        const recipient = consultationForm.getAttribute('data-recipient') || 'mustafa.cici12@hotmail.com';
+        const recipient = consultationForm.getAttribute('data-recipient') || 'papirushukuk@gmail.com';
         const scriptUrl = (consultationForm.getAttribute('data-script-url') || '').trim();
 
         const firstName = (document.getElementById('firstName')?.value || '').trim();
