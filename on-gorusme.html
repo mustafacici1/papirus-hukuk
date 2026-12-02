@@ -71,14 +71,11 @@
     "mainEntity": {
       "@type": "LegalService",
       "name": "Papirüs Hukuk & Danışmanlık Bürosu",
-      "telephone": "+90-266-714-0000",
       "email": "papirushukuk@gmail.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "İnönü Caddesi No: 42/3",
         "addressLocality": "Bandırma",
         "addressRegion": "Balıkesir",
-        "postalCode": "10200",
         "addressCountry": "TR"
       }
     }
@@ -168,9 +165,9 @@
           <i data-lucide="calendar" class="w-4 h-4"></i>
           <span>Ön Görüşme Randevusu</span>
         </a>
-        <a class="btn-secondary w-full justify-center !py-3" href="tel:+902667140000">
-          <i data-lucide="phone" class="w-4 h-4 text-bronze"></i>
-          <span>+90 (266) 714 00 00</span>
+        <a class="btn-secondary w-full justify-center !py-3" href="mailto:papirushukuk@gmail.com">
+          <i data-lucide="mail" class="w-4 h-4 text-bronze"></i>
+          <span>papirushukuk@gmail.com</span>
         </a>
       </div>
     </div>
@@ -218,20 +215,25 @@
             <div class="flex items-start gap-4">
               <i data-lucide="check-circle-2" class="w-6 h-6 text-bronze shrink-0 mt-0.5"></i>
               <div class="flex flex-col">
-                <h3 class="card-title">Formunuz İletilmiştir</h3>
-                <p class="text-sm leading-relaxed mt-1" style="color: var(--text-secondary);">
+                <h3 class="card-title" id="statusTitle">Talebiniz Hazırlandı</h3>
+                <p class="text-sm leading-relaxed mt-1" style="color: var(--text-secondary);" id="statusBody">
                   Tarafımıza ulaştırdığınız ön bilgilendirme talebi kaydedilmiştir. İnceleme sonucunda, belirttiğiniz iletişim bilgileri üzerinden en geç 1-3 iş günü içinde tarafınıza geri dönüş sağlanacaktır.
                 </p>
+                <div class="hidden mt-4 pt-3 border-t border-[var(--border)] flex flex-wrap gap-2.5" id="mailtoFallbackActions">
+                  <a id="directMailtoLink" href="#" class="btn-primary !py-2 !px-4 !text-xs">
+                    <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+                    <span>E-Posta Uygulamasıyla Gönder</span>
+                  </a>
+                  <a id="gmailComposeLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary !py-2 !px-4 !text-xs">
+                    <span>Gmail Web ile Gönder</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
 
-          <form class="editorial-card p-6 sm:p-8 lg:p-10 flex flex-col gap-8" id="preConsultationForm" action="https://formsubmit.co/papirushukuk@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="Yeni Ön Görüşme Randevu Talebi - Papirüs Hukuk">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="text" name="_honey" style="display:none">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_next" value="https://papirushukuk.com/on-gorusme.html?gonderildi=1">
+          <form class="editorial-card p-6 sm:p-8 lg:p-10 flex flex-col gap-8" id="preConsultationForm" data-recipient="mustafa.cici12@hotmail.com" data-web3forms-key="">
+            <input type="text" name="_honey" id="honeypotField" style="display:none" tabindex="-1" autocomplete="off">
             <!-- Section 01 -->
             <div class="border-b border-[var(--border)] pb-4">
               <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze block mb-1">Kısım 01</span>
@@ -368,22 +370,17 @@
           <div class="dark-section rounded-lg p-6 md:p-7 border border-[#2c2f2b]">
             <div class="flex items-center gap-2 mb-3">
               <i data-lucide="map-pin" class="w-4 h-4 text-[#b89668]"></i>
-              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#b89668]">İletişim &amp; Ofis</span>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#b89668]">İletişim Bilgileri</span>
             </div>
-            <p class="font-serif text-2xl text-[#f4f2ed] mb-2">Papirüs Hukuk Bürosu</p>
+            <p class="font-serif text-2xl text-[#f4f2ed] mb-1">Papirüs Hukuk Bürosu</p>
             <p class="text-sm text-[#a3a198] leading-relaxed mb-5">
-              İnönü Caddesi No: 42/3<br/>
-              10200 Bandırma / Balıkesir
+              Bandırma / Balıkesir
             </p>
             <div class="w-full h-px bg-[#2c2f2b] mb-5"></div>
             <div class="flex flex-col gap-3 text-sm">
-              <div class="flex items-center justify-between">
-                <span class="text-[#a3a198]">Telefon:</span>
-                <a class="text-[#f4f2ed] font-medium hover:text-[#b89668] transition-colors" href="tel:+902667140000">+90 (266) 714 00 00</a>
-              </div>
-              <div class="flex items-center justify-between">
+              <div class="flex items-center justify-between gap-2">
                 <span class="text-[#a3a198]">E-Posta:</span>
-                <a class="text-[#f4f2ed] font-medium hover:text-[#b89668] transition-colors" href="mailto:papirushukuk@gmail.com">papirushukuk@gmail.com</a>
+                <a class="text-[#f4f2ed] font-medium hover:text-[#b89668] transition-colors break-all" href="mailto:papirushukuk@gmail.com">papirushukuk@gmail.com</a>
               </div>
             </div>
           </div>
@@ -411,7 +408,7 @@
   </section>
 
   <!-- 3-Step Evaluation Timeline -->
-  <section class="w-full border-y border-[var(--border)] py-16 md:py-20" style="background-color: var(--bg-subtle);">
+  <section class="w-full border-t border-[var(--border)] py-16 md:py-20" style="background-color: var(--bg-subtle);">
     <div class="max-w-[1320px] mx-auto px-5 md:px-8 lg:px-12">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-gsap-stagger>
         <div class="editorial-card p-7 flex flex-col justify-between">
@@ -430,7 +427,7 @@
             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Aşama 02</span>
             <h4 class="card-title mt-1.5 mb-2.5">Görüşme Randevusu</h4>
             <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
-              Talebiniz doğrultusunda ofisimizde yüz yüze ya da çevrim içi ortamda görüşme saati belirlenir.
+              Talebiniz doğrultusunda yüz yüze ya da çevrim içi ortamda görüşme saati belirlenir.
             </p>
           </div>
           <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Ortak Planlama</span>
@@ -445,55 +442,6 @@
             </p>
           </div>
           <span class="text-[11px] font-mono uppercase tracking-[0.14em] text-bronze mt-6 pt-4 border-t border-[var(--border)]">Süreç: Bilgilendirme</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MAP & DETAILED REACH SECTION -->
-  <section class="w-full py-16 md:py-24">
-    <div class="max-w-[1320px] mx-auto px-5 md:px-8 lg:px-12">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center" data-gsap="reveal">
-        <div class="lg:col-span-5 flex flex-col space-y-5">
-          <div>
-            <span class="eyebrow mb-2">Ofis &amp; Ulaşım</span>
-            <h2 class="section-title">Ofisimiz</h2>
-            <p class="text-sm md:text-base leading-relaxed mt-3" style="color: var(--text-secondary);">
-              Balıkesir ili Bandırma ilçesinde bulunan ofisimizde müvekkil kabulü randevu esasıyla gerçekleştirilmektedir.
-            </p>
-          </div>
-
-          <div class="editorial-card p-6 space-y-4">
-            <div class="flex items-start gap-3.5">
-              <i data-lucide="map-pin" class="w-5 h-5 text-bronze mt-0.5"></i>
-              <div>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.15em]" style="color: var(--muted);">Adres</span>
-                <p class="text-sm font-medium mt-0.5" style="color: var(--text);">İnönü Caddesi No: 42/3, 10200 Bandırma / Balıkesir</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3.5">
-              <i data-lucide="phone-call" class="w-5 h-5 text-bronze mt-0.5"></i>
-              <div>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.15em]" style="color: var(--muted);">Telefon</span>
-                <a href="tel:+902667140000" class="text-sm font-medium block mt-0.5 hover:text-bronze transition-colors" style="color: var(--text);">+90 (266) 714 00 00</a>
-              </div>
-            </div>
-            <div class="flex items-start gap-3.5">
-              <i data-lucide="mail" class="w-5 h-5 text-bronze mt-0.5"></i>
-              <div>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.15em]" style="color: var(--muted);">E-Posta</span>
-                <a href="mailto:papirushukuk@gmail.com" class="text-sm font-medium block mt-0.5 hover:text-bronze transition-colors" style="color: var(--text);">papirushukuk@gmail.com</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-7">
-          <div class="editorial-card p-3">
-            <div class="arch-image-frame w-full h-80 sm:h-96">
-              <img src="resim1.avif" alt="Papirüs Hukuk Bürosu Bandırma" class="w-full h-full object-cover" loading="lazy"/>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -547,11 +495,7 @@
         <address class="not-italic flex flex-col space-y-3.5 text-sm text-[#c2c0b6]">
           <div>
             <div class="text-white font-medium">Papirüs Hukuk Bürosu</div>
-            <p class="leading-relaxed text-[#a3a198] mt-0.5">İnönü Caddesi No: 42/3, 10200 Bandırma / Balıkesir</p>
-          </div>
-          <div class="flex items-center gap-2.5">
-            <i data-lucide="phone" class="w-4 h-4 text-[#b89668]"></i>
-            <a class="hover:text-white transition-colors" href="tel:+902667140000">+90 (266) 714 00 00</a>
+            <p class="leading-relaxed text-[#a3a198] mt-0.5">Bandırma / Balıkesir</p>
           </div>
           <div class="flex items-center gap-2.5">
             <i data-lucide="mail" class="w-4 h-4 text-[#b89668]"></i>
